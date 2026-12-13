@@ -4,8 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Descubre la Hogaza Navideña</title>
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       min-height: 100vh;
@@ -16,6 +20,7 @@
       color: #17352b;
       font: 1.125rem/1.6 system-ui, sans-serif;
     }
+
     main {
       width: min(100%, 36rem);
       padding: clamp(28px, 7vw, 56px);
@@ -23,19 +28,54 @@
       border-radius: 16px;
       background: #fffaf2;
     }
+
     h1 {
       margin: 0 0 20px;
       font: 700 clamp(2.2rem, 7vw, 3.5rem)/1.06 Georgia, serif;
     }
-    p { margin: 0 0 20px; }
-    p:last-child { margin: 0; font-weight: 650; }
+
+    p {
+      margin: 0 0 20px;
+    }
+
+    .app-link {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: #00754a;
+      color: #fff;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .app-link:hover {
+      background: #005c3a;
+    }
+
+    .app-link:focus-visible {
+      outline: 3px solid #17352b;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 480px) {
+      .app-link {
+        display: block;
+        width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>🎄 Descubre la Hogaza Navideña</h1>
     <p>Haz una pausa con tu café favorito y una rebanada de Hogaza Navideña.</p>
-    <p>Pídela en tu próxima visita a Starbucks.</p>
+    <p><strong>Pídela en tu próxima visita a Starbucks.</strong></p>
+
+    <!-- Sustituye esta URL por el enlace de apertura de la app. -->
+    <a class="app-link" href="https://app.example.com/inicio">
+      Volver a la app de Starbucks
+    </a>
   </main>
 </body>
 </html>
